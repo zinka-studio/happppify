@@ -64,7 +64,10 @@ def collect(src, args):
             spent += cost
             out += got
             notes.append(f"Apify {label}: {len(got)} posts, estimated cost ${cost:.3f}")
-    notes.append(f"estimated total cost: ${spent:.3f} (check the real number in the Apify console)")
+    if spent:
+        notes.append(f"estimated total cost: ${spent:.3f} (check the real number in the Apify console)")
+    else:
+        notes.append("total cost: $0, no Apify run completed")
     return out, notes
 
 
