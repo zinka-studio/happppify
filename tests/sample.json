@@ -1,0 +1,51 @@
+[
+ {
+  "shortCode": "A1",
+  "ownerUsername": "example_one",
+  "url": "https://www.instagram.com/p/A1/",
+  "caption": "Regular post",
+  "timestamp": "2026-12-30T08:00:00+00:00",
+  "likesCount": 120,
+  "commentsCount": 10
+ },
+ {
+  "shortCode": "A2",
+  "ownerUsername": "example_one",
+  "url": "https://www.instagram.com/p/A2/",
+  "caption": "Another post",
+  "timestamp": "2026-12-30T08:00:00+00:00",
+  "likesCount": 90,
+  "commentsCount": 8
+ },
+ {
+  "shortCode": "A3",
+  "ownerUsername": "example_one",
+  "url": "https://www.instagram.com/p/A3/",
+  "caption": "comment GUIDE and I will send it",
+  "timestamp": "2026-12-30T08:00:00+00:00",
+  "likesCount": 2400,
+  "commentsCount": 310,
+  "videoPlayCount": 52000
+ },
+ {
+  "shortCode": "B1",
+  "ownerUsername": "example_two",
+  "url": "https://www.instagram.com/p/B1/",
+  "caption": "Plain post",
+  "timestamp": "2026-12-30T08:00:00+00:00",
+  "likesCount": 300,
+  "commentsCount": 20
+ },
+ {
+  "shortCode": "B2",
+  "ownerUsername": "example_two",
+  "url": "https://www.instagram.com/p/B2/",
+  "caption": "Tips for today",
+  "timestamp": "2026-12-30T08:00:00+00:00",
+  "likesCount": 350,
+  "commentsCount": 25
+ },
+ {
+  "error": "not a post"
+ }
+]

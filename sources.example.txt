@@ -1,0 +1,16 @@
+# Copy this file to sources.txt and replace the examples with your own.
+[accounts]
+natgeo
+nasa
+
+[hashtags]
+automation
+
+[settings]
+source: auto        # auto | official | apify
+per_account: 5
+per_hashtag: 4
+since_days: 14
+budget_usd: 0.20    # 0 means no cap
+price_per_result: 0.0027
+top_n: 10
