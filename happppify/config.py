@@ -24,7 +24,7 @@ def load_env(path=None):
 
 @dataclass
 class Settings:
-    source: str = "auto"           # auto | official | apify
+    source: str = "official"       # auto | official | apify
     per_account: int = 5
     per_hashtag: int = 4
     since_days: int = 14

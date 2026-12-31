@@ -7,7 +7,7 @@ import os
 import sys
 from pathlib import Path
 
-from . import apify, config, meta, report, posts as posts_mod
+from . import apify, config, export, meta, report, posts as posts_mod
 
 
 def collect(src, args):
@@ -26,7 +26,7 @@ def collect(src, args):
     use_meta = have["meta"] and mode in ("auto", "official")
     use_apify = have["apify"] and mode in ("auto", "apify")
     if mode == "official" and not have["meta"]:
-        raise SystemExit("source: official needs META_GRAPH_TOKEN and META_IG_USER_ID in .env")
+        raise SystemExit("source: official needs META_GRAPH_TOKEN and META_IG_USER_ID in .env. See docs/INSTALL.md, section 7")
     if mode == "apify" and not have["apify"]:
         raise SystemExit("source: apify needs APIFY_API_TOKEN in .env")
     if not (use_meta or use_apify):
@@ -91,5 +91,6 @@ def main(argv=None):
     out_dir.mkdir(exist_ok=True)
     target = out_dir / f"{dt.date.today().isoformat()}.md"
     target.write_text(report.render(top, notes), encoding="utf-8")
-    print(f"{len(found)} posts, report: {target}")
+    export.write(found, out_dir / dt.date.today().isoformat())
+    print(f"{len(found)} posts, report: {target} (all the data: .csv and .json next to it)")
     return 0
